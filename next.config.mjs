@@ -1,4 +1,4 @@
-const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1] || 'schedular-app';
+const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1] || 'schedular';
 const basePath = process.env.NODE_ENV === 'production' ? '/' + repositoryName : '';
 
 /** @type {import('next').NextConfig} */

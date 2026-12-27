@@ -33,7 +33,7 @@ function sendNotFound(response) {
 const server = http.createServer(async (request, response) => {
   const requestUrl = new URL(request.url ?? "/", `http://${request.headers.host ?? "127.0.0.1"}`);
   const pathname = decodeURIComponent(requestUrl.pathname);
-  const projectPath = pathname === '/schedular-app' || pathname.startsWith('/schedular-app/') ? pathname.slice('/schedular-app'.length) : pathname;
+  const projectPath = pathname === '/schedular' || pathname.startsWith('/schedular/') ? pathname.slice('/schedular'.length) : pathname;
   const safePath = projectPath.replace(/^\/+/, "");
 
   const candidates = [

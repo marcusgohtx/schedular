@@ -2,11 +2,11 @@
 
 The current app is published on [ChatGPT Sites](https://schedular.marcusgohtx.chatgpt.site/). This repository contains the original Next.js application extracted from the portfolio and configured for GitHub Pages.
 
-Repository: https://github.com/marcusgohtx/schedular-app
+Repository: https://github.com/marcusgohtx/schedular
 
-Original GitHub Pages URL: https://marcusgohtx.github.io/schedular-app/
+Original GitHub Pages URL: https://marcusgohtx.github.io/schedular/
 
-The local folder and app name remain `schedular`. The older private `marcusgohtx/schedular` repository is not used.
+The local folder and app name remain `schedular`. The older private `marcusgohtx/old-schedular` repository is archived and not used.
 
 ## Current app and source
 
@@ -30,7 +30,7 @@ Run `npm ci`, then `npm run dev`. Open http://localhost:3000.
 
 Run `npm run lint` and `npm run build` before publishing. The static build is in `out/`.
 
-After building, run `npm run preview` and open http://127.0.0.1:3001/schedular-app/ to inspect the static output.
+After building, run `npm run preview` and open http://127.0.0.1:3001/schedular/ to inspect the static output.
 
 ## GitHub Pages deployment
 
